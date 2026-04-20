@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello World! I'm Yuna Yeneskia 👋
 
 <!--
 **yunayeneskia524/yunayeneskia524** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+-🌱 I’m currently learning **React.js**
+🤖🤖🤖
+
+![siuuuu](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3UzbmVjYWg1czBvODF1bnV6ZjI1a3Via2VibWF4d2ExbzgweGl3YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FKKT0Ro1ZuuYivPgEs/giphy.gif)
